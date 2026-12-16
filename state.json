@@ -1,64 +1,88 @@
 {
  "port": {
   "trend": {
-   "cash": 13756.32714473801,
+   "cash": 14416.066547065213,
    "positions": {
-    "SOL": {
-     "side": "short",
-     "entry": 60.0,
-     "opened": "06.12. 10:29 UTC",
-     "stop": 57.5328
-    },
-    "ETH": {
-     "side": "short",
-     "entry": 1443.26,
-     "opened": "06.12. 19:20 UTC",
-     "stop": 1443.26
-    },
-    "DOGE": {
-     "side": "short",
-     "entry": 0.04897,
-     "opened": "06.12. 19:20 UTC",
-     "stop": 0.045864
-    },
     "ADA": {
      "side": "short",
      "entry": 0.12819,
      "opened": "06.12. 19:20 UTC",
-     "stop": 0.1247896
+     "stop": 0.1219296
     },
     "AVAX": {
      "side": "short",
      "entry": 5.676,
      "opened": "06.12. 19:20 UTC",
-     "stop": 6.13008
-    },
-    "XRP": {
-     "side": "short",
-     "entry": 0.8012,
-     "opened": "07.12. 11:40 UTC",
-     "stop": 0.766792
-    },
-    "BTC": {
-     "side": "short",
-     "entry": 49580.38,
-     "opened": "09.12. 12:51 UTC",
-     "stop": 46146.235199999996
-    },
-    "LINK": {
-     "side": "short",
-     "entry": 7.424,
-     "opened": "09.12. 12:51 UTC",
-     "stop": 7.221760000000001
+     "stop": 5.676
     },
     "DOT": {
      "side": "short",
      "entry": 0.5384,
      "opened": "10.12. 04:14 UTC",
-     "stop": 0.581472
+     "stop": 0.5384
     }
    },
    "trades": [
+    {
+     "time": "16.12. 18:01 UTC",
+     "sym": "LINK",
+     "side": "short",
+     "entry": 7.424,
+     "exit": 6.748,
+     "pl": 89.26,
+     "plPct": 8.93,
+     "why": "signal pao na CEKAJ"
+    },
+    {
+     "time": "16.12. 18:01 UTC",
+     "sym": "DOGE",
+     "side": "short",
+     "entry": 0.04897,
+     "exit": 0.04259,
+     "pl": 128.48,
+     "plPct": 12.85,
+     "why": "signal pao na CEKAJ"
+    },
+    {
+     "time": "16.12. 18:01 UTC",
+     "sym": "XRP",
+     "side": "short",
+     "entry": 0.8012,
+     "exit": 0.7165,
+     "pl": 103.92,
+     "plPct": 10.39,
+     "why": "signal pao na CEKAJ"
+    },
+    {
+     "time": "16.12. 18:01 UTC",
+     "sym": "SOL",
+     "side": "short",
+     "entry": 60.0,
+     "exit": 53.16,
+     "pl": 112.2,
+     "plPct": 11.22,
+     "why": "signal pao na CEKAJ"
+    },
+    {
+     "time": "16.12. 18:01 UTC",
+     "sym": "ETH",
+     "side": "short",
+     "entry": 1443.26,
+     "exit": 1314.3,
+     "pl": 87.55,
+     "plPct": 8.76,
+     "why": "signal pao na CEKAJ"
+    },
+    {
+     "time": "16.12. 18:01 UTC",
+     "sym": "BTC",
+     "side": "short",
+     "entry": 49580.38,
+     "exit": 42632.69,
+     "pl": 138.33,
+     "plPct": 13.83,
+     "why": "signal pao na CEKAJ"
+    },
     {
      "time": "16.12. 06:36 UTC",
      "sym": "BNB",
@@ -1998,73 +2022,9 @@
      "pl": 13.62,
      "plPct": 1.36,
      "why": "signal pao na CEKAJ"
-    },
-    {
-     "time": "28.08. 18:46 UTC",
-     "sym": "DOT",
-     "side": "long",
-     "entry": 0.8576,
-     "exit": 0.8376,
-     "pl": -25.12,
-     "plPct": -2.51,
-     "why": "trailing stop — dobit zakljucana"
-    },
-    {
-     "time": "28.08. 18:46 UTC",
-     "sym": "ADA",
-     "side": "long",
-     "entry": 0.22108,
-     "exit": 0.2003,
-     "pl": -95.79,
-     "plPct": -9.58,
-     "why": "automatski stop"
-    },
-    {
-     "time": "26.08. 23:40 UTC",
-     "sym": "LINK",
-     "side": "long",
-     "entry": 11.31,
-     "exit": 11.592,
-     "pl": 23.13,
-     "plPct": 2.31,
-     "why": "signal pao na CEKAJ"
-    },
-    {
-     "time": "26.08. 23:40 UTC",
-     "sym": "XRP",
-     "side": "long",
-     "entry": 1.4114,
-     "exit": 1.4213,
-     "pl": 5.21,
-     "plPct": 0.52,
-     "why": "signal pao na CEKAJ"
-    },
-    {
-     "time": "26.08. 10:52 UTC",
-     "sym": "LINK",
-     "side": "long",
-     "entry": 11.312,
-     "exit": 11.457,
-     "pl": 11.02,
-     "plPct": 1.1,
-     "why": "signal pao na CEKAJ"
-    },
-    {
-     "time": "26.08. 10:52 UTC",
-     "sym": "XRP",
-     "side": "long",
-     "entry": 1.4085,
-     "exit": 1.4327,
-     "pl": 15.38,
-     "plPct": 1.54,
-     "why": "signal pao na CEKAJ"
     }
    ],
    "eq": [
-    {
-     "t": 1784910888949,
-     "v": 9763.87
-    },
     {
      "t": 1784910942876,
      "v": 9766.01
@@ -6060,50 +6020,80 @@
     {
      "t": 1797403026571,
      "v": 14301.37
+    },
+    {
+     "t": 1797444076615,
+     "v": 14568.66
     }
    ]
   },
   "kontra": {
-   "cash": 4631.519443049289,
+   "cash": 4209.305538210054,
    "positions": {
-    "ADA": {
-     "side": "long",
-     "entry": 0.12819,
-     "opened": "06.12. 19:20 UTC",
-     "stop": 0.1179348
-    },
-    "XRP": {
-     "side": "long",
-     "entry": 0.8012,
-     "opened": "07.12. 11:40 UTC",
-     "stop": 0.7371040000000001
-    },
-    "LINK": {
-     "side": "long",
-     "entry": 7.424,
-     "opened": "09.12. 12:51 UTC",
-     "stop": 6.830080000000001
-    },
-    "SOL": {
-     "side": "long",
-     "entry": 57.45,
-     "opened": "11.12. 10:19 UTC",
-     "stop": 52.854000000000006
-    },
-    "ETH": {
-     "side": "long",
-     "entry": 1392.78,
-     "opened": "16.12. 06:36 UTC",
-     "stop": 1281.3576
-    },
     "AVAX": {
      "side": "long",
      "entry": 5.564,
      "opened": "16.12. 06:36 UTC",
      "stop": 5.11888
+    },
+    "DOT": {
+     "side": "long",
+     "entry": 0.5213,
+     "opened": "16.12. 18:01 UTC",
+     "stop": 0.479596
     }
    },
    "trades": [
+    {
+     "time": "16.12. 18:01 UTC",
+     "sym": "LINK",
+     "side": "long",
+     "entry": 7.424,
+     "exit": 6.748,
+     "pl": -92.86,
+     "plPct": -9.29,
+     "why": "automatski stop"
+    },
+    {
+     "time": "16.12. 18:01 UTC",
+     "sym": "ADA",
+     "side": "long",
+     "entry": 0.12819,
+     "exit": 0.11724,
+     "pl": -87.22,
+     "plPct": -8.72,
+     "why": "automatski stop"
+    },
+    {
+     "time": "16.12. 18:01 UTC",
+     "sym": "XRP",
+     "side": "long",
+     "entry": 0.8012,
+     "exit": 0.7165,
+     "pl": -107.52,
+     "plPct": -10.75,
+     "why": "automatski stop"
+    },
+    {
+     "time": "16.12. 18:01 UTC",
+     "sym": "SOL",
+     "side": "long",
+     "entry": 57.45,
+     "exit": 53.16,
+     "pl": -76.47,
+     "plPct": -7.65,
+     "why": "signal pao na CEKAJ"
+    },
+    {
+     "time": "16.12. 18:01 UTC",
+     "sym": "ETH",
+     "side": "long",
+     "entry": 1392.78,
+     "exit": 1314.3,
+     "pl": -58.15,
+     "plPct": -5.81,
+     "why": "signal pao na CEKAJ"
+    },
     {
      "time": "16.12. 06:36 UTC",
      "sym": "DOT",
@@ -8053,63 +8043,9 @@
      "pl": 61.41,
      "plPct": 6.14,
      "why": "val se okrenuo"
-    },
-    {
-     "time": "15.09. 21:28 UTC",
-     "sym": "DOGE",
-     "side": "short",
-     "entry": 0.09094,
-     "exit": 0.08007,
-     "pl": 117.73,
-     "plPct": 11.77,
-     "why": "val se okrenuo"
-    },
-    {
-     "time": "14.09. 19:25 UTC",
-     "sym": "LINK",
-     "side": "short",
-     "entry": 12.81,
-     "exit": 11.728,
-     "pl": 82.67,
-     "plPct": 8.27,
-     "why": "trailing stop — dobit zakljucana"
-    },
-    {
-     "time": "14.09. 19:25 UTC",
-     "sym": "ADA",
-     "side": "short",
-     "entry": 0.2192,
-     "exit": 0.21319,
-     "pl": 25.62,
-     "plPct": 2.56,
-     "why": "trailing stop — dobit zakljucana"
-    },
-    {
-     "time": "14.09. 19:25 UTC",
-     "sym": "XRP",
-     "side": "short",
-     "entry": 1.3575,
-     "exit": 1.468,
-     "pl": -83.2,
-     "plPct": -8.32,
-     "why": "automatski stop"
-    },
-    {
-     "time": "14.09. 19:25 UTC",
-     "sym": "SOL",
-     "side": "short",
-     "entry": 106.23,
-     "exit": 103.5,
-     "pl": 23.9,
-     "plPct": 2.39,
-     "why": "trailing stop — dobit zakljucana"
     }
    ],
    "eq": [
-    {
-     "t": 1784910888949,
-     "v": 9967.07
-    },
     {
      "t": 1784910942876,
      "v": 9964.92
@@ -12105,6 +12041,10 @@
     {
      "t": 1797403026571,
      "v": 4386.07
+    },
+    {
+     "t": 1797444076616,
+     "v": 4193.31
     }
    ]
   },
@@ -12115,70 +12055,70 @@
      "entry": 0.05119,
      "opened": "06.12. 01:44 UTC",
      "size": 1000.0,
-     "stop": 0.04637835
+     "stop": 0.04554
     },
     "SOL": {
      "side": "short",
      "entry": 60.0,
      "opened": "06.12. 10:29 UTC",
      "size": 1000.0,
-     "stop": 57.25619999999999
+     "stop": 55.020599999999995
     },
     "APT": {
      "side": "short",
      "entry": 0.3557,
      "opened": "06.12. 10:29 UTC",
      "size": 1000.0,
-     "stop": 0.33202799999999993
+     "stop": 0.3205395
     },
     "DOGE": {
      "side": "short",
      "entry": 0.04897,
      "opened": "06.12. 19:20 UTC",
      "size": 1000.0,
-     "stop": 0.0456435
+     "stop": 0.04408065
     },
     "ADA": {
      "side": "short",
      "entry": 0.12819,
      "opened": "06.12. 19:20 UTC",
      "size": 1000.0,
-     "stop": 0.12418964999999998
+     "stop": 0.12134339999999999
     },
     "SUI": {
      "side": "short",
      "entry": 0.5874,
      "opened": "06.12. 19:20 UTC",
      "size": 1000.0,
-     "stop": 0.5463765
+     "stop": 0.5344739999999999
     },
     "SEI": {
      "side": "short",
      "entry": 0.03132,
      "opened": "07.12. 11:41 UTC",
      "size": 1000.0,
-     "stop": 0.029911499999999997
+     "stop": 0.029011049999999997
     },
     "XRP": {
      "side": "short",
      "entry": 0.7843,
      "opened": "08.12. 02:11 UTC",
      "size": 1000.0,
-     "stop": 0.7631054999999999
+     "stop": 0.7415775
     },
     "AVAX": {
      "side": "short",
      "entry": 5.727,
      "opened": "08.12. 13:20 UTC",
      "size": 1000.0,
-     "stop": 5.956080000000001
+     "stop": 5.666624999999999
     },
     "BTC": {
      "side": "short",
      "entry": 47479.71,
      "opened": "12.12. 04:16 UTC",
      "size": 1000.0,
-     "stop": 45924.3783
+     "stop": 44124.83415
     }
    },
    "trades": [
@@ -14184,10 +14124,6 @@
     }
    ],
    "eq": [
-    {
-     "t": 1784910888949,
-     "v": 10239.72
-    },
     {
      "t": 1784910942876,
      "v": 10237.93
@@ -18183,15 +18119,17 @@
     {
      "t": 1797403026571,
      "v": 13211.41
+    },
+    {
+     "t": 1797444076616,
+     "v": 13472.76
     }
    ],
    "limits": {},
    "muted": {
-    "NEAR": "short",
     "INJ": "short",
     "ARB": "short",
     "XLM": "short",
-    "ETH": "short",
     "GRT": "short",
     "SAND": "short",
     "UNI": "short",
@@ -18206,37 +18144,37 @@
    "vault": 2414.83
   }
  },
- "last_run": "16.12. 06:37 UTC",
+ "last_run": "16.12. 18:01 UTC",
  "last_prices": {
-  "BTC": 44371.38,
-  "ETH": 1392.78,
-  "SOL": 55.32,
-  "XRP": 0.7373,
-  "BNB": 430.81,
-  "DOGE": 0.0441,
-  "ADA": 0.11999,
-  "AVAX": 5.564,
-  "LINK": 6.944,
-  "DOT": 0.5387,
-  "LTC": 42.261,
-  "BCH": 180.38,
-  "XLM": 0.1156,
-  "UNI": 3.7945,
-  "ATOM": 0.9195,
-  "NEAR": 2.2764,
-  "APT": 0.3208,
-  "AAVE": 86.38,
-  "FIL": 0.383,
-  "ALGO": 0.09895,
-  "ICP": 1.4117,
-  "ETC": 4.573,
-  "HBAR": 0.04481,
-  "ARB": 0.09932,
-  "OP": 0.06108,
-  "INJ": 4.727,
-  "SUI": 0.5279,
-  "SEI": 0.0289,
-  "GRT": 0.013675,
-  "SAND": 0.027021
+  "BTC": 42632.69,
+  "ETH": 1314.3,
+  "SOL": 53.16,
+  "XRP": 0.7165,
+  "BNB": 417.02,
+  "DOGE": 0.04259,
+  "ADA": 0.11724,
+  "AVAX": 5.475,
+  "LINK": 6.748,
+  "DOT": 0.5213,
+  "LTC": 40.274,
+  "BCH": 175.99,
+  "XLM": 0.112076,
+  "UNI": 3.6912,
+  "ATOM": 0.8921,
+  "NEAR": 2.14,
+  "APT": 0.3097,
+  "AAVE": 84.12,
+  "FIL": 0.3793,
+  "ALGO": 0.09308,
+  "ICP": 1.3298,
+  "ETC": 4.391,
+  "HBAR": 0.044,
+  "ARB": 0.09739,
+  "OP": 0.06114,
+  "INJ": 4.676,
+  "SUI": 0.5164,
+  "SEI": 0.02803,
+  "GRT": 0.013357,
+  "SAND": 0.026158
  }
 }
